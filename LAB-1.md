@@ -1,11 +1,11 @@
 # Report for Lab Assignment 1
 ## Class ID - 24
 
--------------------------------------------------------------------------------------
 
 ## I. Introduction
 
 The Module-1 of CS5590 class provides the introduction to core data structures of the Python programming language. Focused was to explore and to use the python built-in data structure such as lists, dictionary, tuples, web scraping, Object Oriented Concepts and Scientific packages in Python. We also learned different Machine Algorithms  and techniques such as Linear Regression, Logistic Regression, K-Mean Clustering, NLTK and different Classifications and learn data exploratory techniques. I used the learnt concept from Module-1 and developed the solutions for given problem in Lab-1
+
 
 ## II. Objectives
 
@@ -25,5 +25,21 @@ The Module-1 of CS5590 class provides the introduction to core data structures o
 
 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model using RMSE and R2 and report if you saw any improvement before and after the EDA.
 
+
+## III. Tools/Software: 
+* PyCharm
+* Python3 Interpreter
+* Anaconda
+
+
+## IV. Datasets Used:
+
+* Boston Housing: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html
+* Kaggle: https://www.kaggle.com/prasadperera/the-boston-housing-dataset
+
+
+## IV. Problems
+
+### Question 1: Given a collection of integers that might contain duplicates, nums, return all possible subsets. Do not include null subset.
 
 
