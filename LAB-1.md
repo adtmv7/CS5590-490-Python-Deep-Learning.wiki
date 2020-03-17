@@ -1,4 +1,4 @@
-Report for Lab Assignment 1
+### Report for Lab Assignment 1
 Class ID - 24
 
 I. Introduction
