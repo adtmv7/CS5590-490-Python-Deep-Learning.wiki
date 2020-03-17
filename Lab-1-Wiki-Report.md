@@ -129,6 +129,11 @@ The Module-1 of CS5590 class provides the introduction to core data structures o
 
 ### Question 6: Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn. Report which K is the best using the elbow method and Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)?
 
+![6_1](https://user-images.githubusercontent.com/55365082/76817345-94786c80-67d0-11ea-8d45-a44b4f8e24ec.png)
+![6_2](https://user-images.githubusercontent.com/55365082/76817347-95110300-67d0-11ea-944d-2d75d539e105.png)
+![6_3](https://user-images.githubusercontent.com/55365082/76817349-95110300-67d0-11ea-93b5-9e365b80b140.png)
+![6_4](https://user-images.githubusercontent.com/55365082/76817350-95a99980-67d0-11ea-8e64-59a1208156fd.png)
+
 ### Workflow/Approaches:
 * Import the appropriate libraries as needed
 * Identify the data set (Boston housing data set) to be used and read the same
@@ -143,9 +148,22 @@ The Module-1 of CS5590 class provides the introduction to core data structures o
 * Update the number of clusters to be generated and identify the score obtained correspondingly
 * Evaluate the scores obtained across different number of clusters and identify the optimal clusters maximizing the performance using K-Means clustering
 
+![6_1](https://user-images.githubusercontent.com/55365082/76817384-a78b3c80-67d0-11ea-8a50-5179f8152c63.png)
+![6_2](https://user-images.githubusercontent.com/55365082/76817386-a78b3c80-67d0-11ea-999e-274f76a32223.png)
+![6_3](https://user-images.githubusercontent.com/55365082/76817387-a823d300-67d0-11ea-9ee6-f6763f9aff1c.png)
+![6_4](https://user-images.githubusercontent.com/55365082/76817389-a823d300-67d0-11ea-9fd3-234b0aa5bb01.png)
+![6_5](https://user-images.githubusercontent.com/55365082/76817391-a823d300-67d0-11ea-8dbf-fc26d6dc0b44.png)
+
+![6_5](https://user-images.githubusercontent.com/55365082/76817351-95a99980-67d0-11ea-80ed-43dfc5b553b3.png)
+![6_6](https://user-images.githubusercontent.com/55365082/76817353-95a99980-67d0-11ea-9d4a-513b82849b5c.png)
+
 
 
 ### Question 7: Write a program in which take an Input file, use the simple approach below to summarize a text file, read the data from a file, tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate and print the concatenated result?
+
+![7_1](https://user-images.githubusercontent.com/55365082/76817466-e3be9d00-67d0-11ea-9fae-be7ba6b70178.png)
+
+![7_2](https://user-images.githubusercontent.com/55365082/76817458-e1f4d980-67d0-11ea-89be-a80bc5a7e699.png)
 
 ### Workflow/Approaches:
 * The primary objective is to summarize text data made available as a text file. The process of text summarization involved the following steps.
@@ -158,9 +176,19 @@ The Module-1 of CS5590 class provides the introduction to core data structures o
 * Extract the sentences identified containing the most frequented tri-grams
 * Concatenate the sentences identified and display the result obtained
 
+![7_3](https://user-images.githubusercontent.com/55365082/76817460-e28d7000-67d0-11ea-91cb-69ae2c529593.png)
+![7_4](https://user-images.githubusercontent.com/55365082/76817461-e28d7000-67d0-11ea-996c-37cfcb3d9a02.png)
+![7_5](https://user-images.githubusercontent.com/55365082/76817462-e3260680-67d0-11ea-91fa-f19dd9658782.png)
+![7_6](https://user-images.githubusercontent.com/55365082/76817463-e3260680-67d0-11ea-9762-88a938a4f9ea.png)
+![7_7](https://user-images.githubusercontent.com/55365082/76817465-e3260680-67d0-11ea-9781-53308915ae2f.png)
+
+
 
 
 ### Question 8: Create Multiple Regression by choosing a dataset of your choice. Evaluate the model using RMSE and R2 and report if you saw any improvement before and after the EDA?
+
+![8_1](https://user-images.githubusercontent.com/55365082/76817509-094ba680-67d1-11ea-9182-3985d32e256b.png)
+![8_2](https://user-images.githubusercontent.com/55365082/76817511-09e43d00-67d1-11ea-828e-7e180520a7c6.png)
 
 ### Workflow/Approaches:
 
@@ -176,6 +204,10 @@ The Module-1 of CS5590 class provides the introduction to core data structures o
 * Using the training data set, fit the appropriate model on the revised data set with the handling of the null values
 * Using the test data set, evaluate the performance of the model fit based on the mean squared error computed for the same
 * Evaluate the performance of the model with and without the nulls values processed within the data set
+
+
+![8_3](https://user-images.githubusercontent.com/55365082/76817512-09e43d00-67d1-11ea-82fe-52ba266b83d9.png)
+![8_4](https://user-images.githubusercontent.com/55365082/76817513-0a7cd380-67d1-11ea-8ae5-fcc0467fa9a8.png)
 
 
 
