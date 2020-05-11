@@ -25,7 +25,7 @@ The Module-2 of CS5590/490 class provided a good introduction to the foundations
 * IMDB movie reviews
 * MNIST dataset
 
-##V Workflow/Approaches:
+## V. Workflow/Approaches:
 * Identify the specific data set to be used for the deep learning model for given problem.
 * Load the appropriate data set as needed
 * Process, filter and select only the required information from the data.
@@ -43,7 +43,7 @@ The Module-2 of CS5590/490 class provided a good introduction to the foundations
 * Identify the accuracy and loss associated with the model obtained from tensor flow
 * Visualize the results (accuracy, loss) obtained from the tensor flow as graphical presentation
 
-##V Concepts:
+## VI. Concepts:
 * Linear regression sequential data analysis 
 * Logistic regression data analysis 
 * Image classification using CNN model 
