@@ -52,3 +52,9 @@ The Module-2 of CS5590/490 class provided a good introduction to the foundations
 * Autoencoding resulting in encoding and decoding of images
 
 ## VII. [Source Code & Report](https://github.com/adtmv7/CS5590-490-Python-Deep-Learning/tree/master/LAB2)
+
+## VIII. References:
+* www.google.com
+* www.https://towardsdatascience.com/
+* https://www.analyticsvidhya.com/
+* https://machinelearningmastery.com/
