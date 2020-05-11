@@ -51,4 +51,4 @@ The Module-2 of CS5590/490 class provided a good introduction to the foundations
 * LSTM model-based text classification 
 * Autoencoding resulting in encoding and decoding of images
 
-## VII. Source Code and Report: Please refer here - https://github.com/adtmv7/CS5590-490-Python-Deep-Learning/tree/master/LAB2 
+## VII. Source Code and Report: Please refer here - [Source Code & Report](https://github.com/adtmv7/CS5590-490-Python-Deep-Learning/tree/master/LAB2)
