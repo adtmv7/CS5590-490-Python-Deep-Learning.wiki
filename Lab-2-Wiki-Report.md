@@ -53,7 +53,9 @@ The Module-2 of CS5590/490 class provided a good introduction to the foundations
 
 ## VII. [Source Code & Report](https://github.com/adtmv7/CS5590-490-Python-Deep-Learning/tree/master/LAB2)
 
-## VIII. References:
+## VIII. [Video](https://www.loom.com/share/c27493ae0d7b4eff91e0be9aafedd421)
+
+## IX. References:
 * www.google.com
 * www.https://towardsdatascience.com/
 * https://www.analyticsvidhya.com/
